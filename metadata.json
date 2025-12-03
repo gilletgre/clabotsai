@@ -1,0 +1,7 @@
+{
+  "name": "Clabot Voice Assistant",
+  "description": "Assistant vocal intelligent pour Clabots Tools (Avatar + Voicebot) spécialisé en outillage et quincaillerie.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
